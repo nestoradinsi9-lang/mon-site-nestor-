@@ -1,0 +1,66 @@
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+}body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+}.carte {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: lightgray;
+}.carte img {
+    width: 150px;
+    border-radius: 50%;
+}button {
+    background-color: blue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: darkblue;
+}@media screen and (max-width: 600px) {
+
+    .carte {
+        width: 90%;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+}footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: black;
+    color: white;
+}.carte {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: lightgray;
+}
